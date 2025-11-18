@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="autor" content="Adam Bartosz">
+    <meta name="copyright" content="Dominika Stęchły-Maniak">
+    <meta name="generator" content="Visual Studio Code">
+    <meta name="robots" content="follow, index">
+    <meta name="keyword" content="jednostki, tssi">
+    <meta name="description" content="witryna internetowa o unitach w html5">
+    <title>Witryna o unitach</title>
+    <link rel="stylesheet" href="../style/style.css">
+
+</head>
+
+<body>
+    <h1>Jednostki względne</h1>
+    <ul>
+
+        <li><a href="../index.html">Powrót na stronę główną</a></li>
+        <li><a href="podstrona1.html">bezwzględne</a></li>
+
+
+    </ul><br><br>
+    <dl style="font-size: 100%">
+        <dt>Jednostki względne</dt>
+        <dd>Jednostki względne podają długość w odniesieniu do innego rozmiaru.<br> Względne jednostki długości
+            stosujemy, gdy chcemy się odwołać do rozmiaru innego elementu<br> (np. wysokości aktualnie używanej
+            czcionki).<br>Przykłady jednostek względnych to: em, ex, ch, rem, vw, vh, vmin, vmax, %</dd>
+    </dl><br><br>
+    <h2>Informacje o unitach</h2>
+    <table>
+        <tr>
+            <th>Symbol</th>
+            <th>Rozmiar</th>
+            <th>Zastosowanie</th>
+        </tr>
+        <tr>
+            <td>em</td>
+            <td>Względem rozmiaru obecnie używanej czcionki (2em to czcionka 2 razy większa)</td>
+            <td>Odstępy, takie jak marginesy i paddingi rosną razem z wielkością tekstu</td>
+        </tr>
+        <tr>
+            <td>ex</td>
+            <td>Względem wielkości wysokości litery "x" w tej czcionce (zwykle około 0,5 em, ale to zależy od czcionki)
+            </td>
+            <td>Rzadko używane; przydatne w przypadkach, gdy skupiamy się na małych literach</td>
+        </tr>
+        <tr>
+            <td>ch</td>
+            <td>Względem wielkości szerokości cyfry "0" w tej czcionce </td>
+            <td>Używane, gdy skupiamy się na tworzeniu kolumn o określonej liczbie znaków</td>
+        </tr>
+        <tr>
+            <td>rem</td>
+            <td>Względem wielkości czcionki całego html-a (rem- "r" oznacza "root")</td>
+            <td>Dobre do skalowanych stron. Nie zagnieżdża się</td>
+        </tr>
+        <tr>
+            <td>vw</td>
+            <td>Względem szerokości okna przeglądarki</td>
+            <td>Strony, które mają zmieniać się wraz ze zmianą wielkości okna (1vw to 1% szerokości okna)</td>
+        </tr>
+        <tr>
+            <td>vh</td>
+            <td>Względem wysokości okna przeglądarki</td>
+            <td>Strony, które mają zmieniać się wraz ze zmianą wielkości okna (1vh to 1% wysokości okna)</td>
+        </tr>
+        <tr>
+            <td>vmin</td>
+            <td>Względem mniejszego z wymiarów okna przeglądarki (wysokości lub szerokości)</td>
+            <td>Elementy, które mają zachować proporcje na wielu orientacjach ekranu (1 % mniejszej wartości- height
+                alabo width)</td>
+        </tr>
+        <tr>
+            <td>vmax</td>
+            <td>Względem większego z wymiarów okna przeglądarki (wysokości lub szerokości)</td>
+            <td>Elementy, które mają być zwsze duże, niezależnie od wielkości okna przeglądarki (1 % większej wartości-
+                height
+                alabo width)</td>
+        </tr>
+        <tr>
+            <td>%</td>
+            <td>Względem rozmiaru rodzica</td>
+            <td>Responsywność strony, niezmieniające się stosunki rozmiarów na stronie</td>
+        </tr>
+    </table>
+    <br><br>
+    <h2>Jednostki względne</h2>
+    <table>
+        <tr>
+            <th>Jednostka</th>
+            <th>Parametry</th>
+            <th colspan="2">Tekst normalny</th>
+            <th>Tekst po zmianie</th>
+        </tr>
+        <tr>
+            <td>em</td>
+            <td><label>Ile wynosi (em)</label>
+                <input type="range" min="0.1" max="5" value="1" id="rangeem" step="0.1"><span id="valueem"></span>
+            </td>
+            <td>
+                <div id="tekstmmem" contenteditable="true" style="font-size:10mm;">Jakiś tekst</div>
+            </td>
+            <td>1cm</td>
+            <td>
+                <div id="tekstpozmianieem" contenteditable="true">Jakiś inny tekst</div>
+            </td>
+        </tr>
+        <tr>
+            <td>ex</td>
+            <td>
+                <label>Ile wynosi (ex)</label>
+                <input type="range" min="0.1" max="5" value="1" id="rangeex" step="0.1">
+                <span id="valueex"></span>
+            </td>
+            <td>
+                <div id="tekstmmex" contenteditable="true" style="font-size:10mm;">Jakiś tekst</div>
+            </td>
+            <td>1cm</td>
+            <td>
+                <div id="tekstpozmianieex" contenteditable="true">Jakiś inny tekst</div>
+            </td>
+        </tr>
+        <tr>
+            <td>rem</td>
+            <td>
+                <label>Ile wynosi (rem)</label>
+                <input type="range" min="0.1" max="5" value="1" id="rangerem" step="0.1">
+                <span id="valuerem"></span>
+            </td>
+            <td>
+                <div id="tekstmmrem" contenteditable="true">Jakiś tekst</div>
+            </td>
+            <td style="font-size: 70%;">domyślne<br> ustawienia<br> html-a</td>
+            <td>
+                <div id="tekstpozmianierem" contenteditable="true">Jakiś inny tekst</div>
+            </td>
+        </tr>
+        <tr>
+            <td>vw</td>
+            <td>
+                <label>Ile wynosi (vw)</label>
+                <input type="range" min="0.1" max="5" value="1" id="rangevw" step="0.1">
+                <span id="valuevw"></span>
+            </td>
+            <td>
+                <div id="tekstmmvw" contenteditable="true" style="font-size:10mm;">Jakiś tekst</div>
+            </td>
+            <td id="rozmiaroknaw"></td>
+            <td>
+                <div id="tekstpozmianieww" contenteditable="true">Jakiś inny tekst</div>
+            </td>
+        </tr>
+        <tr>
+            <td>vh</td>
+            <td>
+                <label>Ile wynosi (vh)</label>
+                <input type="range" min="0.1" max="5" value="1" id="rangevh" step="0.1">
+                <span id="valuevh"></span>
+            </td>
+            <td>
+                <div id="tekstmmvh" contenteditable="true" style="font-size:10mm;">Jakiś tekst</div>
+            </td>
+            <td id="rozmiaroknavh"></td>
+            <td>
+                <div id="tekstpozmianievh" contenteditable="true">Jakiś inny tekst</div>
+            </td>
+        </tr>
+        <tr>
+            <td>vmin</td>
+            <td>
+                <label>Ile wynosi (vmin)</label>
+                <input type="range" min="0.1" max="5" value="1" id="rangevmin" step="0.1">
+                <span id="valuevmin"></span>
+            </td>
+            <td>
+                <div id="tekstmmvmin" contenteditable="true" style="font-size:10mm;">Jakiś tekst</div>
+            </td>
+            <td id="rozmiaroknavmin"></td>
+            <td>
+                <div id="tekstpozmianievmin" contenteditable="true">Jakiś inny tekst</div>
+            </td>
+        </tr>
+        <tr>
+            <td>vmax</td>
+            <td>
+                <label>Ile wynosi (vmax)</label>
+                <input type="range" min="0.1" max="5" value="1" id="rangevmax" step="0.1">
+                <span id="valuevmax"></span>
+            </td>
+            <td>
+                <div id="tekstmmvmax" contenteditable="true" style="font-size:10mm;">Jakiś tekst</div>
+            </td>
+            <td id="rozmiaroknavmax"></td>
+            <td>
+                <div id="tekstpozmianievmax" contenteditable="true">Jakiś inny tekst</div>
+            </td>
+        </tr>
+        <tr>
+            <td>%</td>
+            <td>
+                <label>Ile wynosi (%)</label>
+                <input type="range" min="1" max="200" value="100" id="rangepercent" step="1">
+                <span id="valuepercent"></span>
+            </td>
+            <td>
+                <div id="tekstmmpercent" contenteditable="true" style="font-size:10mm;">Jakiś tekst</div>
+            </td>
+            <td>1cm</td>
+            <td>
+                <div id="tekstpozmianiepercent" contenteditable="true">Jakiś inny tekst</div>
+            </td>
+        </tr>
+    </table><br><br>
+    <script>
+        const emRange = document.getElementById("rangeem");
+        const emValue = document.getElementById("valueem");
+        const tekstem2 = document.getElementById("tekstpozmianieem");
+        const tekstem1 = document.getElementById("tekstmmem");
+
+        function aktualizujem() {
+            const mmFontSize = parseFloat(getComputedStyle(tekstem1).fontSize);
+            const em = emRange.value;
+            emValue.textContent = em + "em";
+            tekstem2.style.fontSize = (mmFontSize * em) + "px";
+        }
+
+        emRange.addEventListener("input", aktualizujem);
+        aktualizujem();
+
+
+        const exRange = document.getElementById("rangeex");
+        const exValue = document.getElementById("valueex");
+        const tekstEx2 = document.getElementById("tekstpozmianieex");
+        const tekstEx1 = document.getElementById("tekstmmex");
+
+        function aktualizujEx() {
+
+            const tmp = document.createElement("span");
+            tmp.textContent = "x";
+            tmp.style.fontSize = getComputedStyle(tekstEx1).fontSize;
+            tmp.style.visibility = "hidden";
+            document.body.appendChild(tmp);
+
+            const exFontSize = tmp.offsetHeight;
+            document.body.removeChild(tmp);
+
+            const ex = exRange.value;
+            exValue.textContent = ex + "ex";
+            tekstEx2.style.fontSize = (exFontSize * ex) + "px";
+        }
+
+        exRange.addEventListener("input", aktualizujEx);
+        aktualizujEx();
+
+
+
+        const remRange = document.getElementById("rangerem");
+        const remValue = document.getElementById("valuerem");
+        const tekstRem2 = document.getElementById("tekstpozmianierem");
+        const root = document.documentElement;
+
+        function aktualizujRem() {
+            const remFontSize = parseFloat(getComputedStyle(root).fontSize);
+            const rem = remRange.value;
+            remValue.textContent = rem + "rem";
+            tekstRem2.style.fontSize = (remFontSize * rem) + "px";
+        }
+
+        remRange.addEventListener("input", aktualizujRem);
+        aktualizujRem();
+
+
+
+        const vwRange = document.getElementById("rangevw");
+        const vwValue = document.getElementById("valuevw");
+        const tekstVw2 = document.getElementById("tekstpozmianieww");
+        const viewportWidth = () => window.innerWidth;
+        const rozmiaroknaW = document.getElementById("rozmiaroknaw")
+
+        function aktualizujVw() {
+            const vw = vwRange.value;
+            vwValue.textContent = vw + "vw";
+            tekstVw2.style.fontSize = (viewportWidth() * vw / 100) + "px";
+            rozmiaroknaW.textContent = viewportWidth() + "px";
+        }
+
+        vwRange.addEventListener("input", aktualizujVw);
+        window.addEventListener("resize", aktualizujVw);
+        aktualizujVw()
+
+
+        const vhRange = document.getElementById("rangevh");
+        const vhValue = document.getElementById("valuevh");
+        const tekstVh2 = document.getElementById("tekstpozmianievh");
+        const viewportHeight = () => window.innerHeight;
+        const rozmiaroknaVH = document.getElementById("rozmiaroknavh");
+
+        function aktualizujVh() {
+            const vh = vhRange.value;
+            vhValue.textContent = vh + "vh";
+            tekstVh2.style.fontSize = (viewportHeight() * vh / 100) + "px";
+            rozmiaroknaVH.textContent = viewportHeight() + "px";
+        }
+
+        vhRange.addEventListener("input", aktualizujVh);
+        window.addEventListener("resize", aktualizujVh);
+        aktualizujVh();
+
+
+        const vminRange = document.getElementById("rangevmin");
+        const vminValue = document.getElementById("valuevmin");
+        const tekstVmin2 = document.getElementById("tekstpozmianievmin");
+        const rozmiaroknaVmin = document.getElementById("rozmiaroknavmin");
+
+        function aktualizujVmin() {
+            const vmin = vminRange.value;
+            const minViewport = Math.min(window.innerWidth, window.innerHeight);
+            vminValue.textContent = vmin + "vmin";
+            tekstVmin2.style.fontSize = (minViewport * vmin / 100) + "px";
+            rozmiaroknaVmin.textContent = minViewport + "px";
+        }
+
+        vminRange.addEventListener("input", aktualizujVmin);
+        window.addEventListener("resize", aktualizujVmin);
+        aktualizujVmin();
+
+
+        const vmaxRange = document.getElementById("rangevmax");
+        const vmaxValue = document.getElementById("valuevmax");
+        const tekstVmax2 = document.getElementById("tekstpozmianievmax");
+        const rozmiaroknaVmax = document.getElementById("rozmiaroknavmax");
+
+        function aktualizujVmax() {
+            const vmax = vmaxRange.value;
+            const maxViewport = Math.max(window.innerWidth, window.innerHeight);
+            vmaxValue.textContent = vmax + "vmax";
+            tekstVmax2.style.fontSize = (maxViewport * vmax / 100) + "px";
+            rozmiaroknaVmax.textContent = maxViewport + "px";
+        }
+
+        vmaxRange.addEventListener("input", aktualizujVmax);
+        window.addEventListener("resize", aktualizujVmax);
+        aktualizujVmax();
+
+
+        const percentRange = document.getElementById("rangepercent");
+        const percentValue = document.getElementById("valuepercent");
+        const tekstPercent2 = document.getElementById("tekstpozmianiepercent");
+        const rodzic = document.getElementById("tekstmmpercent");
+        const rozmiarRodzica = document.getElementById("rozmiarrodzica");
+
+        function aktualizujPercent() {
+            const percent = percentRange.value;
+            percentValue.textContent = percent + "%";
+            const parentSize = parseFloat(getComputedStyle(rodzic).fontSize);
+            tekstPercent2.style.fontSize = (parentSize * percent / 100) + "px";
+            rozmiarRodzica.textContent = parentSize + "px";
+        }
+
+        percentRange.addEventListener("input", aktualizujPercent);
+        window.addEventListener("resize", aktualizujPercent);
+        aktualizujPercent();
+    </script>
+
+</body>
+
+</html>

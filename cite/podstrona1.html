@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="autor" content="Adam Bartosz">
+    <meta name="copyright" content="Dominika Stęchły-Maniak">
+    <meta name="generator" content="Visual Studio Code">
+    <meta name="robots" content="follow, index">
+    <meta name="keyword" content="jednostki, tssi">
+    <meta name="description" content="witryna internetowa o unitach w html5">
+    <title>Witryna o unitach</title>
+    <link rel="stylesheet" href="../style/style.css">
+
+
+</head>
+
+<body>
+    <h1>Jednostki bezwzględne</h1>
+    <ul>
+
+        <li><a href="../index.html">Powrót na stronę główną</a></li>
+        <li><a href="podstrona2.html">względne</a></li>
+    </ul><br>
+    <dl>
+        <dt>Jednostki bezwzględne</dt>
+        <dd>Jednostki bezwzględne w CSS to stałe jednostki długości, takie jak centymetry (cm), milimetry (mm), cale
+            (in), punkty (pt) i picas (pc), <br>które zawsze mają taki sam rozmiar, niezależnie od rozmiaru ekranu czy
+            okna przeglądarki. Są one niezalecane do używania na ekranach <br>ze względu na ich stałość, która może
+            zakłócić responsywność strony, ale mogą być użyteczne w przypadku druku, gdy rozmiar ma być zawsze taki
+            sam.<br>
+            Jednostki mogą też dotyczyć obracania różnych obiektów (patrz niżej).<br>
+        </dd>
+    </dl><br>
+
+
+    <h2>Informacje o unitach</h2>
+    <table>
+        <tr>
+            <th>Nazwa</th>
+            <th>Symbol</th>
+            <th>Rozmiar</th>
+            <th>Zastosowanie</th>
+        </tr>
+        <tr>
+            <td>Centymetr</td>
+            <td>cm</td>
+            <td>1/2,54 cala = 10mm ≈ 38 px</td>
+            <td>zawsze ten sam rozmiar bez względu na urządzenie, uniwersalny, przydatna w pdf-ach</td>
+        </tr>
+        <tr>
+            <td>Milimetr</td>
+            <td>mm</td>
+            <td>1/25,4 cala = 0,1cm ≈ 3,8 px</td>
+            <td>zawsze ten sam rozmiar bez względu na urządzenie, uniwersalny, przydatna w druku, <br>precyzyjniejszy w
+                użyciu</td>
+        </tr>
+        <tr>
+            <td>Piksel</td>
+            <td>px</td>
+            <td>1/96 cala ≈ 0,2646 mm</td>
+            <td>stała wielkość, uniwersalność, nieprzyjazny dla responsywności</td>
+        </tr>
+
+        <tr>
+            <td>Ćwierć milimetra</td>
+            <td>q</td>
+            <td>1/4 mm = 0,025cm &lt;1px</td>
+            <td>zawsze ten sam rozmiar bez względu na urządzenie, uniwersalny, przydatna w druku, <br>bardzo precyzyjny
+                w użyciu, zwłaszcza przy małych elementach</td>
+        </tr>
+        <tr>
+            <td>Cal</td>
+            <td>in</td>
+            <td>2,54 cm = 96px</td>
+            <td>jest podstawą przeliczeń wszystkich jednostek absolutnych, dokładne skalowanie elementów</td>
+        </tr>
+
+        <tr>
+            <td>Punkt typograficzny</td>
+            <td>pt</td>
+            <td>1 pt = 1/72 in ≈ 0,3528 mm</td>
+            <td>jest podstawą jednostką do ustalania rozmiarów czcionek,<br>rzadko używana, elementy, które muszą
+                odpowiadać drukowi</td>
+        </tr>
+        <tr>
+            <td>Pica</td>
+            <td>pc</td>
+            <td>1pc = 12pt</td>
+            <td>używana w klasycznym druku do kolumn, marginesów i szerokości bloków tekstu, rzadko używana</td>
+        </tr>
+
+    </table><br><br>
+    <h2>Jednostki bezwzgędne</h2><br>
+    <table>
+        <tr>
+            <th>Jednostka</th>
+            <th>Wartość</th>
+            <th>Wypróbuj tekst w tym rozmiarze!</th>
+
+        </tr>
+        <tr>
+            <td>Centymetry</td>
+            <td>
+                <label>Wartość (cm)</label>
+                <input id="wartosccminput" type="number" placeholder="1">
+            </td>
+            <td>
+                <div id="tekstcm" contenteditable="true"
+                    style="border:1px solid #ccc; padding:10px; margin-left:auto; margin-right:auto; width:300px">
+
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Milimetry</td>
+            <td>
+                <label>Wartość (mm)</label>
+                <input id="wartoscmminput" type="number" placeholder="7">
+            </td>
+            <td>
+                <div id="tekstmm" contenteditable="true"
+                    style="border:1px solid #ccc; padding:10px; margin-left:auto; margin-right:auto; width:300px">
+                    Przykładowy tekst
+                </div>
+            </td>
+        </tr>
+
+
+        <tr>
+            <td>Piksele</td>
+            <td>
+                <label>Wartość (px)</label>
+                <input id="wartoscpxinput" type="number" placeholder="10">
+            </td>
+            <td>
+                <div id="tekstpx" contenteditable="true"
+                    style="border:1px solid #ccc; padding:10px; margin-left:auto; margin-right:auto; width:300px">
+
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Ćwierć milimetra</td>
+            <td>
+                <label>Wartość (q)</label>
+                <input id="wartoscQinput" type="number" placeholder="30">
+            </td>
+            <td>
+                <div id="tekstQ" contenteditable="true"
+                    style="border:1px solid #ccc; padding:10px; margin-left:auto; margin-right:auto; width:300px">
+                </div>
+            </td>
+        </tr>
+
+
+        <tr>
+            <td>Cale</td>
+            <td>
+                <label>Wartość (in)</label>
+                <input id="wartoscininput" type="number" placeholder="0,5">
+            </td>
+            <td>
+                <div contenteditable="true"
+                    style="border:1px solid #ccc; padding:10px; margin-left: auto; margin-right: auto; width:300px"
+                    id="tekstin">
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Punkty typograficzne</td>
+            <td>
+                <label>Wartość (pt)</label>
+                <input id="wartoscptinput" type="number" placeholder="15">
+            </td>
+            <td>
+                <div contenteditable="true"
+                    style="border:1px solid #ccc; padding:10px; margin-left: auto; margin-right: auto; width:300px"
+                    id="tekstpt">
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Picas</td>
+            <td>
+                <label>Wartość (pc)</label>
+                <input id="wartoscpcinput" type="number" placeholder="1">
+            </td>
+            <td>
+                <div contenteditable="true"
+                    style="border:1px solid #ccc; padding:10px; margin-left: auto; margin-right: auto; width:300px"
+                    id="tekstpc">
+                </div>
+            </td>
+        </tr>
+    </table><br>
+    <table style="text-align: right">
+        <tr>
+            <th>NAZWA JEDNOSTKI</th>
+            <th colspan="5" style="text-align: center">OBRACAJĄCY SIĘ TEKST</th>
+        </tr>
+        <tr>
+            <td style="text-align: center">stopnie (deg)</td>
+            <td id="tekstdeg" style="font-size: 20px; display: inline-block;">
+                PRZYKŁADOWY TEKST
+            </td>
+            <td>
+                <label>Wpisz liczbę stopni</label>
+                <input type="number" id="degangleinput" placeholder="np. 45">
+            </td>
+            <td>
+                <button onclick="obroctekstprawodeg()">Obróć tekst w prawo</button>
+            </td>
+            <td>
+                <button onclick="obroctekstlewodeg()">Obróć tekst w lewo</button>
+            </td>
+            <td>
+                <button onclick="resetujdeg()">Resetuj</button>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align: center">radiany (rad)</td>
+            <td id="tekstrad" style="font-size: 20px; display: inline-block">PRZYKŁADOWY TEKST</td>
+            <td><label>Wpisz liczbę radianów</label>
+                <input type="number" id="radangleinput" placeholder="np. 1,5">
+            </td>
+            <td>
+                <button onclick="obroctekstpraworad()">Obróć tekst w prawo</button>
+            </td>
+            <td>
+                <button onclick="obroctekstradlewo()">Obróć tekst w lewo</button>
+            </td>
+            <td>
+                <button onclick="resetujrad()">Resetuj</button>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align: center">gradiany (grad)</td>
+            <td id="tekstgrad" style="font-size: 20px; display: inline-block">PRZYKŁADOWY TEKST</td>
+            <td><label>Wpisz liczbę gradianów</label>
+                <input type="number" id="gradangleinput" placeholder="np. 200">
+            </td>
+            <td>
+                <button onclick="obroctekstprawograd()">Obróć tekst w prawo</button>
+            </td>
+            <td>
+                <button onclick="obroctekstgradlewo()">Obróć tekst w lewo</button>
+            </td>
+            <td>
+                <button onclick="resetujgrad()">Resetuj</button>
+            </td>
+        </tr>
+        <tr>
+            <td style="text-align: center">obroty (turn)</td>
+            <td id="tekstturn" style="font-size: 20px; display: inline-block">PRZYKŁADOWY TEKST</td>
+            <td><label>Wpisz liczbę obrotów</label>
+                <input type="number" id="turnangleinput" placeholder="np. 0,5">
+            </td>
+            <td>
+                <button onclick="obroctekstprawoturn()">Obróć tekst w prawo</button>
+            </td>
+            <td>
+                <button onclick="obroctekstturnlewo()">Obróć tekst w lewo</button>
+            </td>
+            <td>
+                <button onclick="resetujturn()">Resetuj</button>
+            </td>
+        </tr>
+
+    </table><br><br>
+
+
+    <br><br>
+    <table>
+        <tr>
+            <th colspan="5">ZAMIANA JEDNOSTEK</th>
+        </tr>
+        <tr>
+            <td>
+                <label>Ilość</label>
+                <input type="number" id="jednstartinput" placeholder="1">
+            </td>
+            <td>
+                <label for="jednstart">Wybierz jednostkę startową:</label>
+                <input list="wejsciejednostek" id="jednstart" name="jednostka_startowa" placeholder="cm">
+            </td>
+            <td>---&gt;</td>
+            <td>
+                <div id="wynik" contenteditable="false" style="border: 0px; width: auto">Ilość: </div>
+            </td>
+            <td>
+                <label for="jednkoniec">Wybierz jednostkę końcową</label>
+                <input list="wyjsciejednostek" id="jednkoniec" name="jednostka_koncowa" placeholder="mm">
+            </td>
+        </tr>
+    </table><br><br>
+
+
+    <datalist id="wejsciejednostek">
+        <option value="cm"></option>
+        <option value="mm"></option>
+        <option value="px"></option>
+        <option value="q"></option>
+        <option value="in"></option>
+        <option value="pt"></option>
+        <option value="pc"></option>
+    </datalist>
+
+    <datalist id="wyjsciejednostek">
+        <option value="cm"></option>
+        <option value="mm"></option>
+        <option value="px"></option>
+        <option value="q"></option>
+        <option value="in"></option>
+        <option value="pt"></option>
+        <option value="pc"></option>
+    </datalist>
+
+
+
+
+
+    <script>
+        let obecnyobrotdeg = 0;
+        let obecnyobrotrad = 0;
+        let obecnyobrotgrad = 0;
+        let obecnyobrotturn = 0;
+        function obroctekstprawodeg() {
+
+            let zmiennadeg = Number(document.getElementById("degangleinput").value);
+            obecnyobrotdeg += zmiennadeg;
+            document.getElementById("tekstdeg").style.transform = `rotate(${obecnyobrotdeg}deg)`;
+        }
+        function obroctekstlewodeg() {
+
+            let zmiennadeg = Number(document.getElementById("degangleinput").value);
+            obecnyobrotdeg -= zmiennadeg;
+            document.getElementById("tekstdeg").style.transform = `rotate(${obecnyobrotdeg}deg)`;
+        }
+        function resetujdeg() {
+            document.getElementById("tekstdeg").style.transform = `rotate(0deg)`;
+            obecnyobrotdeg = 0;
+        }
+        function obroctekstpraworad() {
+
+            let zmiennarad = Number(document.getElementById("radangleinput").value);
+            obecnyobrotrad += zmiennarad;
+            document.getElementById("tekstrad").style.transform = `rotate(${obecnyobrotrad}rad)`;
+        }
+        function obroctekstradlewo() {
+            let zmiennarad = Number(document.getElementById("radangleinput").value);
+            obecnyobrotrad -= zmiennarad;
+            document.getElementById("tekstrad").style.transform = `rotate(${obecnyobrotrad}rad)`;
+        }
+        function resetujrad() {
+            document.getElementById("tekstrad").style.transform = `rotate(0rad)`;
+            obecnyobrotrad = 0;
+        }
+
+        function obroctekstprawograd() {
+
+            let zmiennagrad = Number(document.getElementById("gradangleinput").value);
+            obecnyobrotgrad += zmiennagrad;
+            document.getElementById("tekstgrad").style.transform = `rotate(${obecnyobrotgrad}grad)`;
+        }
+        function obroctekstgradlewo() {
+            let zmiennagrad = Number(document.getElementById("gradangleinput").value);
+            obecnyobrotgrad -= zmiennagrad;
+            document.getElementById("tekstgrad").style.transform = `rotate(${obecnyobrotgrad}grad)`;
+        }
+        function resetujgrad() {
+            document.getElementById("tekstgrad").style.transform = `rotate(0grad)`;
+            obecnyobrotgrad = 0;
+        }
+
+
+        function obroctekstprawoturn() {
+
+            let zmiennaturn = Number(document.getElementById("turnangleinput").value);
+            obecnyobrotturn += zmiennaturn;
+            document.getElementById("tekstturn").style.transform = `rotate(${obecnyobrotturn}turn)`;
+        }
+        function obroctekstturnlewo() {
+            let zmiennaturn = Number(document.getElementById("turnangleinput").value);
+            obecnyobrotturn -= zmiennaturn;
+            document.getElementById("tekstturn").style.transform = `rotate(${obecnyobrotturn}turn)`;
+        }
+        function resetujturn() {
+            document.getElementById("tekstturn").style.transform = `rotate(0turn)`;
+            obecnyobrotturn = 0;
+        }
+
+
+
+
+
+        const wartoscInput = document.getElementById("jednstartinput");
+        const jednostkaWe = document.getElementById("jednstart");
+        const jednostkaWy = document.getElementById("jednkoniec");
+        const wynikDiv = document.getElementById("wynik");
+
+        const przelicznik = {
+            cm: 1,
+            mm: 10,
+            px: 37.7952755906,
+            q: 40,
+            in: 0.3937007874,
+            pt: 28.3464567,
+            pc: 2.362204724
+        };
+
+        function przelicz() {
+            const wartosc = parseFloat(wartoscInput.value);
+            if (isNaN(wartosc)) {
+                wynikDiv.textContent = "Wpisz liczbę!";
+                return;
+            }
+
+            const we = jednostkaWe.value;
+            const wy = jednostkaWy.value;
+
+            if (!przelicznik[we] || !przelicznik[wy]) {
+                wynikDiv.textContent = "Wybierz jednostki!";
+                return;
+            }
+
+            const wartoscCm = wartosc / przelicznik[we];
+            const wynik = wartoscCm * przelicznik[wy];
+
+            wynikDiv.textContent = `Wynik: ${wynik.toFixed(4)} (${wy})`;
+        }
+
+        wartoscInput.addEventListener("input", przelicz);
+        jednostkaWe.addEventListener("input", przelicz);
+        jednostkaWy.addEventListener("input", przelicz);
+
+
+
+
+        const inputCM = document.getElementById("wartosccminput");
+        const tekstCM = document.getElementById("tekstcm");
+        const defaultCM = 1;
+        inputCM.value = defaultCM;
+        tekstCM.style.fontSize = `${defaultCM}cm`;
+        tekstCM.textContent = `Przykładowy tekst (${defaultCM} cm)`;
+        inputCM.addEventListener("input", function () {
+            let wartoscCM = this.value;
+            let aktualnyTekst = tekstCM.textContent;
+            let bezNawiasow = aktualnyTekst.replace(/\([^)]*\)/g, "").trim();
+            tekstCM.style.fontSize = `${wartoscCM}cm`;
+            tekstCM.textContent = `${bezNawiasow} (${wartoscCM} cm)`;
+        });
+
+
+        const inputMM = document.getElementById("wartoscmminput");
+        const tekstMM = document.getElementById("tekstmm");
+        const defaultMM = 7;
+
+        inputMM.value = defaultMM;
+        tekstMM.style.fontSize = `${defaultMM}mm`;
+        tekstMM.textContent = `Przykładowy tekst (${defaultMM} mm)`;
+        inputMM.addEventListener("input", function () {
+            let wartoscMM = this.value;
+            let aktualnyTekst = tekstMM.textContent;
+            let bezNawiasow = aktualnyTekst.replace(/\([^)]*\)/g, "").trim();
+            tekstMM.style.fontSize = `${wartoscMM}mm`;
+            tekstMM.textContent = `${bezNawiasow} (${wartoscMM} mm)`;
+        });
+
+
+        const inputIN = document.getElementById("wartoscininput");
+        const tekstIN = document.getElementById("tekstin");
+        const defaultIN = 0.5;
+
+        inputIN.value = defaultIN;
+        tekstIN.style.fontSize = `${defaultIN}in`;
+        tekstIN.textContent = `Przykładowy tekst (${defaultIN} in)`;
+
+        inputIN.addEventListener("input", function () {
+            let wartoscIN = this.value;
+            let aktualnyTekst = tekstIN.textContent;
+            let bezNawiasow = aktualnyTekst.replace(/\([^)]*\)/g, "").trim();
+            tekstIN.style.fontSize = `${wartoscIN}in`;
+            tekstIN.textContent = `${bezNawiasow} (${wartoscIN} in)`;
+        });
+
+        const inputPT = document.getElementById("wartoscptinput");
+        const tekstPT = document.getElementById("tekstpt");
+        const defaultPT = 15;
+
+        inputPT.value = defaultPT;
+        tekstPT.style.fontSize = `${defaultPT}pt`;
+        tekstPT.textContent = `Przykładowy tekst (${defaultPT} pt)`;
+
+        inputPT.addEventListener("input", function () {
+            let wartoscPT = this.value;
+            let aktualnyTekst = tekstPT.textContent;
+            let bezNawiasow = aktualnyTekst.replace(/\([^)]*\)/g, "").trim();
+            tekstPT.style.fontSize = `${wartoscPT}pt`;
+            tekstPT.textContent = `${bezNawiasow} (${wartoscPT} pt)`;
+        });
+
+        const inputPC = document.getElementById("wartoscpcinput");
+        const tekstPC = document.getElementById("tekstpc");
+        const defaultPC = 1;
+
+        inputPC.value = defaultPC;
+        tekstPC.style.fontSize = `${defaultPC}pc`;
+        tekstPC.textContent = `Przykładowy tekst (${defaultPC} pc)`;
+
+        inputPC.addEventListener("input", function () {
+            let wartoscPC = this.value;
+            let aktualnyTekst = tekstPC.textContent;
+            let bezNawiasow = aktualnyTekst.replace(/\([^)]*\)/g, "").trim();
+            tekstPC.style.fontSize = `${wartoscPC}pc`;
+            tekstPC.textContent = `${bezNawiasow} (${wartoscPC} pc)`;
+        });
+
+
+        const inputQ = document.getElementById("wartoscQinput");
+        const tekstQ = document.getElementById("tekstQ");
+        const defaultQ = 30;
+
+        inputQ.value = defaultQ;
+        tekstQ.style.fontSize = `${defaultQ}q`;
+        tekstQ.textContent = `Przykładowy tekst (${defaultQ} q)`;
+
+        inputQ.addEventListener("input", function () {
+            let wartoscQ = this.value;
+            let aktualnyTekst = tekstQ.textContent;
+            let bezNawiasow = aktualnyTekst.replace(/\([^)]*\)/g, "").trim();
+            tekstQ.style.fontSize = `${wartoscQ}q`;
+            tekstQ.textContent = `${bezNawiasow} (${wartoscQ} q)`;
+        });
+
+        const inputPX = document.getElementById("wartoscpxinput");
+        const tekstPX = document.getElementById("tekstpx");
+        const defaultPX = 10;
+
+        inputPX.value = defaultPX;
+        tekstPX.style.fontSize = `${defaultPX}px`;
+        tekstPX.textContent = `Przykładowy tekst (${defaultPX} px)`;
+
+        inputPX.addEventListener("input", function () {
+            let wartoscPX = this.value;
+            let aktualnyTekst = tekstPX.textContent;
+            let bezNawiasow = aktualnyTekst.replace(/\([^)]*\)/g, "").trim();
+            tekstPX.style.fontSize = `${wartoscPX}px`;
+            tekstPX.textContent = `${bezNawiasow} (${wartoscPX} px)`;
+        });
+        ///      zaczynam regex
+        //  \(znajdź dosłowny "("
+        //   [^)]   potem dowolny znak, który NIE JEST ")"
+        //    * powtórz to wiele razy
+        // \)     aż trafisz na dosłowny ")"
+        //       / g     rób to dla wszystkich wystąpień (globalnie)
+        //   ""     zamień znalezione fragmenty na pusty tekst
+        //    trim() usuń spacje na brzegach
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,232 @@
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+
+body {
+    line-height: 1;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: '';
+    content: none;
+}
+
+
+
+
+table,
+th,
+td {
+    border-collapse: collapse;
+    border: 1px solid black;
+    padding: 4px;
+}
+
+td,
+th {
+    vertical-align: bottom;
+}
+
+th {
+    font-weight: bold;
+    font-size: 140%
+}
+
+h1 {
+    font-size: 48px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 120%;
+}
+
+
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+
+}
+
+h2 {
+    font-size: 30px
+}
+
+div {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 300px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+body {
+    background-image: radial-gradient(circle, white, #5ff, green);
+    text-align: center
+}
+
+
+#centralny {
+    width: 500px;
+    height: 200px;
+    font-size: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    margin-top: 100px;
+    border: 6px solid black;
+    animation: rainbow 20s linear infinite;
+
+}
+
+@keyframes rainbow {
+    0% {
+        background-color: red;
+    }
+
+    14% {
+        background-color: orange;
+    }
+
+    28% {
+        background-color: yellow;
+    }
+
+    42% {
+        background-color: green;
+    }
+
+    57% {
+        background-color: blue;
+    }
+
+    71% {
+        background-color: indigo;
+    }
+
+    85% {
+        background-color: violet;
+    }
+
+    100% {
+        background-color: red;
+    }
+}

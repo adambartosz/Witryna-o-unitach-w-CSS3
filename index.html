@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="autor" content="Adam Bartosz">
+    <meta name="copyright" content="Dominika Stęchły-Maniak">
+    <meta name="generator" content="Visual Studio Code">
+    <meta name="robots" content="follow, index">
+    <meta name="keyword" content="jednostki, tssi">
+    <meta name="description" content="witryna internetowa o unitach w html5">
+    <title>Witryna o unitach</title>
+    <link rel="stylesheet" href="style/style.css">
+    <style>
+        ul {
+            font-size: 300%;
+        }
+
+        h1 {
+            font-size: 70px;
+        }
+
+        body {
+            background-image: url(img/animacja_tecza.gif);
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="hjeden">Strona główna</h1>
+    <ul>
+        <li><a>Typy jednostek</a></li>
+        <li><a href="cite/podstrona1.html">bezwzględne</a></li>
+        <li><a href="cite/podstrona2.html">względne</a></li>
+    </ul>
+    <div id="centralny">
+        <label>ZMIEŃ ROZMIAR TYTUŁU!</label><input id="suwak" max="200" min="1" value="100" step="1" type="range"><label
+            id="valuesize"></label>
+    </div>
+    <script>
+
+
+
+        const suwak = document.getElementById("suwak");
+        const h1 = document.getElementById("hjeden");
+        const vsize = document.getElementById("valuesize");
+        const bazowyrozmiar = 70;
+        function zmienRozmiar() {
+            const wartosc = suwak.value;
+            h1.style.fontSize = (bazowyrozmiar * wartosc / 100) + "px";
+            vsize.textContent = wartosc + "%";
+        }
+
+        suwak.addEventListener("input", zmienRozmiar);
+
+
+        zmienRozmiar();
+    </script>
+</body>
+
+</html>
